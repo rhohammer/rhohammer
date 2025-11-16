@@ -4,6 +4,11 @@
 
 This is the source code for the paper "𝜌Hammer: Reviving RowHammer Attacks on New Architectures via Prefetching", which is to appear at the 58th IEEE/ACM International Symposium on Microarchitecture (MICRO'25).
 
+Please refer to the up-to-date author's version available on arXiv:
+<p align="left">
+    <a href="https://arxiv.org/abs/2510.16544"><img src="https://img.shields.io/badge/arXiv-2510.16544-b31b1b.svg?style=for-the-badge">
+</p>
+
 ## Quick Start
 
 ### Reverse Engineering
@@ -95,3 +100,6 @@ To cite 𝜌Hammer, please use the following BibTeX entry:
   year={2025}
 }
 ```
+
+## Acknowledgements
+We would like to thank the Intel PSIRT team for their instructive feedback!
